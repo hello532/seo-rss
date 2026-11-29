@@ -5,7 +5,7 @@
 <link>https://hello532.github.io/seo-rss/feeds/webcafe-all.xml</link>
 <description>哥飞社群最新教程（教程流）</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 28 Nov 2026 23:39:18 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:39:25 +0000</lastBuildDate>
 <atom:link href="https://hello532.github.io/seo-rss/feeds/webcafe-all.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>上站第二十四天，聚焦 与 陷阱</title>
@@ -589,6 +589,14 @@
 <guid isPermaLink="true">https://new.web.cafe/tutorial/detail/9h7mmj4kad</guid>
 <pubDate>Sat, 28 Nov 2026 00:05:00 +0000</pubDate>
 <description>哥飞.ai：2026-11-27 哥飞AI做2048引老游焕新思路，引擎迭代与变现讨论密集</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
+</item>
+<item>
+<title>2026-11-28 多个订阅站出单，版权风控成焦点</title>
+<link>https://new.web.cafe/tutorial/detail/4ks8z9nir6</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/4ks8z9nir6</guid>
+<pubDate>Sun, 29 Nov 2026 00:05:02 +0000</pubDate>
+<description>哥飞.ai：2026-11-28 多个订阅站出单，版权风控成焦点</description>
 <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
 </item>
 </channel>
