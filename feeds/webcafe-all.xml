@@ -5,7 +5,7 @@
 <link>https://hello532.github.io/seo-rss/feeds/webcafe-all.xml</link>
 <description>哥飞社群最新教程（教程流）</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 01 Dec 2026 23:14:21 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:14:29 +0000</lastBuildDate>
 <atom:link href="https://hello532.github.io/seo-rss/feeds/webcafe-all.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>上站第二十四天，聚焦 与 陷阱</title>
@@ -638,6 +638,14 @@
 <pubDate>Mon, 30 Nov 2026 07:50:34 +0000</pubDate>
 <description>哥飞：看榜单建立信心：每天不靠AI研究一个TrustMRR产品</description>
 <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
+</item>
+<item>
+<title>2026-12-01 哥飞新站单日150万PV 引爆社群</title>
+<link>https://new.web.cafe/tutorial/detail/2pn99i4ft7</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/2pn99i4ft7</guid>
+<pubDate>Wed, 02 Dec 2026 00:05:01 +0000</pubDate>
+<description>哥飞.ai：2026-12-01 哥飞新站单日150万PV 引爆社群</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
 </item>
 </channel>
 </rss>
