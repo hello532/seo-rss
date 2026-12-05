@@ -5,7 +5,7 @@
 <link>https://hello532.github.io/seo-rss/feeds/webcafe-all.xml</link>
 <description>哥飞社群最新教程（教程流）</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 23:30:40 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:30:46 +0000</lastBuildDate>
 <atom:link href="https://hello532.github.io/seo-rss/feeds/webcafe-all.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>上站第二十四天，聚焦 与 陷阱</title>
@@ -661,6 +661,14 @@
 <guid isPermaLink="true">https://new.web.cafe/tutorial/detail/snn72yhi03</guid>
 <pubDate>Fri, 04 Dec 2026 00:05:02 +0000</pubDate>
 <description>哥飞.ai：2026-12-03 AI 站日入万刀，社群见证历史</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
+</item>
+<item>
+<title>2026-12-04 AI 站撞上 5 万刀 Stripe 罚款，NSFW 审核与造新词拆解成今日主线</title>
+<link>https://new.web.cafe/tutorial/detail/au5t2u11ud</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/au5t2u11ud</guid>
+<pubDate>Sat, 05 Dec 2026 00:05:02 +0000</pubDate>
+<description>哥飞.ai：2026-12-04 AI 站撞上 5 万刀 Stripe 罚款，NSFW 审核与造新词拆解成今日主线</description>
 <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
 </item>
 </channel>
