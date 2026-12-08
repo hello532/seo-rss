@@ -5,7 +5,7 @@
 <link>https://hello532.github.io/seo-rss/feeds/webcafe-all.xml</link>
 <description>哥飞社群最新教程（教程流）</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 06:40:02 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 07:40:07 +0000</lastBuildDate>
 <atom:link href="https://hello532.github.io/seo-rss/feeds/webcafe-all.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>上站第二十四天，聚焦 与 陷阱</title>
@@ -710,6 +710,30 @@
 <pubDate>Tue, 08 Dec 2026 00:05:01 +0000</pubDate>
 <description>哥飞.ai：2026-12-07 社媒裂变出单复盘与品牌正版攻防</description>
 <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
+</item>
+<item>
+<title>用流量来源判断裂变：同日上线三站的导流与 Direct 对照</title>
+<link>https://new.web.cafe/tutorial/detail/lh1iib09s8</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/lh1iib09s8</guid>
+<pubDate>Mon, 07 Dec 2026 13:07:10 +0000</pubDate>
+<description>哥飞：用流量来源判断裂变：同日上线三站的导流与 Direct 对照</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
+</item>
+<item>
+<title>品牌词排名被同名站挤掉：靠站内站外多处信号拉回第 1</title>
+<link>https://new.web.cafe/tutorial/detail/4z029fhcww</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/4z029fhcww</guid>
+<pubDate>Mon, 07 Dec 2026 12:34:05 +0000</pubDate>
+<description>哥飞：品牌词排名被同名站挤掉：靠站内站外多处信号拉回第 1</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
+</item>
+<item>
+<title>CF 账单 634 美元：日志只采样 10%、停部分实验写入省钱</title>
+<link>https://new.web.cafe/tutorial/detail/9jqq0m1sbp</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/9jqq0m1sbp</guid>
+<pubDate>Sun, 06 Dec 2026 09:04:33 +0000</pubDate>
+<description>哥飞：CF 账单 634 美元：日志只采样 10%、停部分实验写入省钱</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
 </item>
 </channel>
 </rss>
