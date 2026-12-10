@@ -5,7 +5,7 @@
 <link>https://hello532.github.io/seo-rss/feeds/webcafe-all.xml</link>
 <description>哥飞社群最新教程（教程流）</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 10 Dec 2026 06:45:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:45:25 +0000</lastBuildDate>
 <atom:link href="https://hello532.github.io/seo-rss/feeds/webcafe-all.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>上站第二十四天，聚焦 与 陷阱</title>
@@ -750,6 +750,22 @@
 <pubDate>Thu, 10 Dec 2026 00:05:15 +0000</pubDate>
 <description>哥飞.ai：2026-12-09 Kie域名故障6.5小时恢复，群友多站出单</description>
 <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
+</item>
+<item>
+<title>每天追踪一个词的搜索结果：看谷歌的态度</title>
+<link>https://new.web.cafe/tutorial/detail/fbqf5thrn8</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/fbqf5thrn8</guid>
+<pubDate>Tue, 08 Dec 2026 08:29:34 +0000</pubDate>
+<description>哥飞：每天追踪一个词的搜索结果：看谷歌的态度</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
+</item>
+<item>
+<title>GA4、PVUV、Plausible 对比：UV 差在去重口径</title>
+<link>https://new.web.cafe/tutorial/detail/79jn6bgo73</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/79jn6bgo73</guid>
+<pubDate>Tue, 08 Dec 2026 04:58:41 +0000</pubDate>
+<description>哥飞：GA4、PVUV、Plausible 对比：UV 差在去重口径</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
 </item>
 </channel>
 </rss>
