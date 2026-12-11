@@ -5,7 +5,7 @@
 <link>https://hello532.github.io/seo-rss/feeds/webcafe-all.xml</link>
 <description>哥飞社群最新教程（教程流）</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 11 Dec 2026 06:48:10 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 07:48:15 +0000</lastBuildDate>
 <atom:link href="https://hello532.github.io/seo-rss/feeds/webcafe-all.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>上站第二十四天，聚焦 与 陷阱</title>
@@ -774,6 +774,22 @@
 <pubDate>Fri, 11 Dec 2026 00:08:55 +0000</pubDate>
 <description>哥飞.ai：2026-12-10 鲜花站刷屏，投流ROI与AI工具热议</description>
 <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
+</item>
+<item>
+<title>裂变分享：把用户的分享内容直接写进网页标题</title>
+<link>https://new.web.cafe/tutorial/detail/765vsgb676</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/765vsgb676</guid>
+<pubDate>Wed, 09 Dec 2026 14:20:04 +0000</pubDate>
+<description>哥飞：裂变分享：把用户的分享内容直接写进网页标题</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
+</item>
+<item>
+<title>AdSense 流量突增被限制投放：看覆盖率判断是否恢复</title>
+<link>https://new.web.cafe/tutorial/detail/v210r8mks3</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/v210r8mks3</guid>
+<pubDate>Tue, 08 Dec 2026 13:18:00 +0000</pubDate>
+<description>哥飞：AdSense 流量突增被限制投放：看覆盖率判断是否恢复</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
 </item>
 </channel>
 </rss>
