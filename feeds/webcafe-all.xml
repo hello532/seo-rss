@@ -5,7 +5,7 @@
 <link>https://hello532.github.io/seo-rss/feeds/webcafe-all.xml</link>
 <description>哥飞社群最新教程（教程流）</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 14 Dec 2026 06:46:41 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 07:46:47 +0000</lastBuildDate>
 <atom:link href="https://hello532.github.io/seo-rss/feeds/webcafe-all.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>上站第二十四天，聚焦 与 陷阱</title>
@@ -814,6 +814,30 @@
 <pubDate>Mon, 14 Dec 2026 00:05:00 +0000</pubDate>
 <description>哥飞.ai：2026-12-13 出海大会直播回顾与建站实操热聊</description>
 <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
+</item>
+<item>
+<title>给用户多套皮肤选：满足不同喜好，热门款设收费点</title>
+<link>https://new.web.cafe/tutorial/detail/o5j99lrstk</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/o5j99lrstk</guid>
+<pubDate>Fri, 11 Dec 2026 11:59:32 +0000</pubDate>
+<description>哥飞：给用户多套皮肤选：满足不同喜好，热门款设收费点</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
+</item>
+<item>
+<title>网页质量看内容稀缺性：单篇有窗口期，要持续产出</title>
+<link>https://new.web.cafe/tutorial/detail/uymq0v9cfw</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/uymq0v9cfw</guid>
+<pubDate>Thu, 10 Dec 2026 17:20:02 +0000</pubDate>
+<description>哥飞：网页质量看内容稀缺性：单篇有窗口期，要持续产出</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
+</item>
+<item>
+<title>产品验证能付费后花钱买量：按一年续费看谷歌广告回报</title>
+<link>https://new.web.cafe/tutorial/detail/rpzehm3czd</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/rpzehm3czd</guid>
+<pubDate>Thu, 10 Dec 2026 10:59:44 +0000</pubDate>
+<description>哥飞：产品验证能付费后花钱买量：按一年续费看谷歌广告回报</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞</dc:creator>
 </item>
 </channel>
 </rss>
