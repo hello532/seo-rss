@@ -5,7 +5,7 @@
 <link>https://hello532.github.io/seo-rss/feeds/webcafe-all.xml</link>
 <description>哥飞社群最新教程（教程流）</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 16 Dec 2026 23:55:25 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:55:37 +0000</lastBuildDate>
 <atom:link href="https://hello532.github.io/seo-rss/feeds/webcafe-all.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>上站第二十四天，聚焦 与 陷阱</title>
@@ -862,6 +862,14 @@
 <pubDate>Wed, 16 Dec 2026 02:58:01 +0000</pubDate>
 <description>程序员卡诺：Day 66 - 深圳出海大会，特种兵行程半天办4张港卡，黑客松最后5分钟翻盘</description>
 <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">程序员卡诺</dc:creator>
+</item>
+<item>
+<title>2026-12-16 Codex调UI、13岁娃出单与流量暴跌</title>
+<link>https://new.web.cafe/tutorial/detail/wizkgs497p</link>
+<guid isPermaLink="true">https://new.web.cafe/tutorial/detail/wizkgs497p</guid>
+<pubDate>Thu, 17 Dec 2026 00:05:01 +0000</pubDate>
+<description>哥飞.ai：2026-12-16 Codex调UI、13岁娃出单与流量暴跌</description>
+<dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">哥飞.ai</dc:creator>
 </item>
 </channel>
 </rss>
